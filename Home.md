@@ -16,6 +16,7 @@ There are MANY jailbreaks which have been released over the years, partially or 
   * SHAtter
   * limera1n
   * 24kpwn
+  * steaks4uce
 * iBoot:
   * arm7go
   * envar
@@ -44,10 +45,13 @@ There are MANY jailbreaks which have been released over the years, partially or 
     * racoon
     * corona
     * safari
+    * posix_spawn
+    * afc2please
   * Sandbox:
     * entitlements
     * shebang
   * Privilege Escalation:
     * launchd socket
+    * ddi
   * Persistence: 
     * launch daemon
